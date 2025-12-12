@@ -1,0 +1,4 @@
+.venv/
+.hf_cache/
+ass3.md
+t5-finetuned-xsum/

@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+accelerate
+peft
+trl
+bitsandbytes
+matplotlib
+scipy
+evaluate
+nltk
+absl-py
+rouge_score
